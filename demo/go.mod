@@ -11,9 +11,9 @@ module github.com/0magnet/ansifilter-go/demo
 go 1.26.6
 
 require (
-	github.com/0magnet/ansifilter-go v0.0.1-0.20261128143120-6df31fcb0a01
-	github.com/0magnet/desk v0.0.3-0.20261130171522-dcd47363e628
-	github.com/0magnet/desk/panes v0.0.1-0.20261130171122-1f1273fd61f2
+	github.com/0magnet/ansifilter-go v0.0.1-0.20261130171725-f5de0ded83db
+	github.com/0magnet/desk v0.0.3-0.20261202000910-0cecb0a15c97
+	github.com/0magnet/desk/panes v0.0.1-0.20261202000556-9373a1d15584
 	github.com/0magnet/netscrape v0.0.1-0.20261126152814-9d99df6c629e
 )
 
