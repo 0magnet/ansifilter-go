@@ -13,16 +13,15 @@ go 1.26.6
 require (
 	github.com/0magnet/ansifilter-go v0.0.1-0.20261130171725-f5de0ded83db
 	github.com/0magnet/desk v0.0.3-0.20261202000910-0cecb0a15c97
-	github.com/0magnet/desk/panes v0.0.1-0.20261202000556-9373a1d15584
+	github.com/0magnet/desk/panes v0.0.1-0.20261202200843-f6e155edf515
 	github.com/0magnet/netscrape v0.0.1-0.20261126152814-9d99df6c629e
 )
 
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
 	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b // indirect
-	github.com/0magnet/sh/v3 v3.13.2-0.20261024150911-145e01c63128 // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261003214924-44e47b732754 // indirect
-	github.com/0magnet/websh v0.0.1-0.20261128195057-47d4c20aba7c // indirect
+	github.com/0magnet/websh v0.0.1-0.20261202193304-984105f67b56 // indirect
 	github.com/0magnet/winbox-go v0.0.1-0.20261126152900-d5f76c817f58 // indirect
 	github.com/0magnet/xterm-go v0.0.1-0.20261123110635-ef9c274ca8f7 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
@@ -34,4 +33,5 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
+	mvdan.cc/sh/v3 v3.15.0 // indirect
 )
