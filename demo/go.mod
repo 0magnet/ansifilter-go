@@ -11,19 +11,19 @@ module github.com/0magnet/ansifilter-go/demo
 go 1.27.0
 
 require (
-	github.com/0magnet/ansifilter-go v0.0.1-0.20261208170802-421dbbbdf3fd
-	github.com/0magnet/desk v0.0.3-0.20261209192150-55a63b741eb7
-	github.com/0magnet/desk/panes v0.0.1-0.20261209191716-6028ce50f79b
+	github.com/0magnet/ansifilter-go v0.0.1-0.20261209192623-4f6fb10146aa
+	github.com/0magnet/desk v0.0.3-0.20261210211340-7556ad75eea1
+	github.com/0magnet/desk/panes v0.0.1-0.20261210210926-8c9f06ce7878
 	github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
 )
 
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
-	github.com/0magnet/bottle v0.0.1-0.20261204170620-754a3da38e36 // indirect
-	github.com/0magnet/websh v0.0.1-0.20261209191220-9558fdb86a16 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261209190817-762628519ad4 // indirect
+	github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50 // indirect
+	github.com/0magnet/websh v0.0.1-0.20261210210426-6ba74935ca4c // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261209190905-4d4320174f0a // indirect
 	github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6 // indirect
-	github.com/benhoyt/goawk v1.32.0 // indirect
+	github.com/benhoyt/goawk v1.33.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/itchyny/gojq v0.12.20 // indirect
